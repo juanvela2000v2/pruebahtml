@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 
+                "cabecera"
+                "principal"
+                "footer";
+}
+
+header{
+    grid-area: cabecera;
+    height: 500px;
+}
+header nav{
+   background: linear-gradient(
+    rgb(125, 1, 123) 0%,
+    rgb(173, 2, 176) 60%,
+    rgb(236, 2, 216));
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 20;
+}
+header nav ul{
+   
+    list-style: none;
+    height: 40px;
+}
+header  li{
+    display:inline-flex;
+    height: 40px;
+}
+header li a{    
+    text-decoration: none;
+    padding:7px 20px 0px 50px;
+    /*padding-top:7px;*/
+    color: rgb(255, 255, 255); 
+    height: 32px;
+    background: rgb(125, 9, 105);
+}
+header{
+    background: linear-gradient(
+        rgb(210, 4, 199),
+         rgb(116, 3, 110));
+}
+header h1{
+    margin-top: 250px;
+    margin-left: -120px;
+    text-align: center;
+    color: antiquewhite;
+}
+header p{
+    color: antiquewhite;
+    margin-left: -220px;
+    text-align: center;
+}
+header img{
+    position: absolute;
+    width: 300px;
+    top:50px;
+    right: 10px;
+    z-index: 0;
+}
+header a:hover{
+    background: rgb(37, 0, 26);
+}
+.main{
+    grid-area: principal;
+    padding-top: 40px;
+    margin: 0 auto;
+    width: 600px;
+}
+.main h2{
+    background: black;
+    color: antiquewhite;
+    padding-left: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+.tabla{
+    border: 1px solid rgb(212, 211, 211);
+    border-collapse: collapse;
+    width: 100%;    
+}
+.tabla td{
+}
+.tabla th{
+    background: rgb(122, 122, 255);
+    color:white;
+    padding: 10px 5px 10px 5px;
+}
+.tabla tbody td{
+    padding: 5px;
+    color: rgb(103, 102, 102);
+}
+.tabla tbody tr:nth-child(even){
+    background: rgb(225, 224, 224);
+}
+.tabla tbody tr:hover{
+    background:rgb(150, 149, 149);
+}
+
+.footer{
+    grid-area: footer;
+    padding-top: 45px;
+    width: 100%;
+    display: inline;
+    background: rgb(50, 2, 38);
+    color:white
+}
+.footer div{
+    width: 300px;
+    display: inline-flex;
+}
+.footer img{
+    width: 80px;
+    border-radius: 50%;
+}
+
